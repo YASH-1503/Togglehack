@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PatchPath</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛠️</text></svg>" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="logo">🛠️ Patch<span>Path</span></div>
+      <nav class="steps-nav" aria-label="Progress">
+        <span class="step" data-stage="issues">1 Issue</span>
+        <span class="step" data-stage="setup">2 Setup</span>
+        <span class="step" data-stage="fix">3 Fix</span>
+        <span class="step" data-stage="pr">4 Pull request</span>
+      </nav>
+      <div class="badges">
+        <span id="mode-badge" class="badge">connecting…</span>
+        <!-- flagjanitor:remove onboarding_flow -->
+        <span id="variant-badge" class="badge hidden"></span>
+        <button id="btn-new-player" class="badge btn-badge hidden" title="Forget this developer and get a new onboarding from Flagsmith">🎲 New developer</button>
+        <!-- flagjanitor:end -->
+      </div>
+    </header>
+
+    <main class="layout">
+      <section id="stage" class="stage"></section>
+      <aside id="help" class="help" aria-label="Help"></aside>
+    </main>
+
+    <footer class="small muted">
+      PatchPath · onboarding A/B tested with <a href="https://flagsmith.com" target="_blank" rel="noopener">Flagsmith Experimentation</a> · Toggle Wars 2026
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
